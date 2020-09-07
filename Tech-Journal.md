@@ -1,0 +1,1 @@
+Folder for all my tech journal entries through the course of the Fall 2020 semester
