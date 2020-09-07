@@ -1,1 +1,2 @@
-Folder for all my tech journal entries through the course of the Fall 2020 semester
+### Lab Date: 9/7/2020
+In this lab, I was required to set up a network within the vSphere virtual environment. So far I have a functional firewall server and windows workstation. The firewall server uses an [OpenSource](https://www.pfsense.org/) security software and is connected to a Local Area Network (LAN) and a Wide Area Network (WAN). My windows workstaion is connected to the LAN 10.0.5.2/24 network for my college class.
