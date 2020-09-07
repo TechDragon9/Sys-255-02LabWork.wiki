@@ -1,0 +1,2 @@
+Lab date: 9/7/20
+In this lab we were required to set up the virtual environment in vSphere. Currently there is a firewall server from pfSense, an Open Source firewall, and a windows workstation. The firewall is connected to a Local Area Network (LAN) and a Wide Area Network (WAN). My windows workstation is connected to a single LAN 10.0.5.2/24 network for the college course.
