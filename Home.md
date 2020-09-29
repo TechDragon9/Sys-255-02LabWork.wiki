@@ -4,4 +4,6 @@ Link to Lab Journal: [https://github.com/TechDragon9/Sys-255-02LabWork/wiki/Cour
 
 Link to Linux Permissions Page: [https://github.com/TechDragon9/Sys-255-02LabWork/wiki/Linux-Permissions](https://github.com/TechDragon9/Sys-255-02LabWork/wiki/Linux-Permissions)
 
+Link to Securing SSH Root page: [https://github.com/TechDragon9/Sys-255-02LabWork/wiki/Securing-SSH-in-CentOS-(Linux)](https://github.com/TechDragon9/Sys-255-02LabWork/wiki/Securing-SSH-in-CentOS-(Linux))
+
 Link to my current diagram model: https://github.com/TechDragon9/Sys-255-02LabWork/issues/1#issue-705992549
