@@ -9,3 +9,5 @@ Link to Securing SSH Root page: [https://github.com/TechDragon9/Sys-255-02LabWor
 Link to my current diagram model: https://github.com/TechDragon9/Sys-255-02LabWork/issues/1#issue-705992549
 
 Link to my Plans if Things go Wrong page: https://github.com/TechDragon9/Sys-255-02LabWork/wiki/Plans-if-Things-go-Wrong
+
+Link to DHCP Set up on Windows: https://github.com/TechDragon9/Sys-255-02LabWork/wiki/DHCP-Vanished%3F!
